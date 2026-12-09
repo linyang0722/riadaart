@@ -39,16 +39,16 @@ var honor = [
 ["assets/honor/ruoyu-gu.jpg","Ruoyu Gu","2025","Parsons · University of Michigan, Art History","帕森斯 · 密歇根大学艺术史专业","顾同学"]
 ];
 
-/* ---- Designers Alliance: avatar + name + graduating school only ---- */
+/* ---- Designers Alliance: graduate designers from top US art schools — full-head avatar + name + school / major only, no works ---- */
 var ally = [
-["assets/honor/jolin-wang.jpg","Jolin Wang","RISD","罗德岛设计学院","王同学"],
-["assets/honor/grace-chen.jpg","Grace Chen","Cornell University","康奈尔大学","陈同学"],
-["assets/honor/oscar-liu.jpg","Oscar Liu","New York University","纽约大学","刘同学"],
-["assets/honor/wanying-yu.jpg","Wanying Yu","SAIC","芝加哥艺术学院","于同学"],
-["assets/honor/jiahan-he.jpg","Jiahan He","LaGuardia High School of Music & Art","拉瓜迪亚艺术高中","何同学"],
-["assets/honor/yucheng-long.jpg","Yucheng Long","LaGuardia High School of Music & Art","拉瓜迪亚艺术高中","龙同学"],
-["assets/honor/luoruilian-yu.jpg","Luoruilian Yu","Pratt Institute","普瑞特艺术学院","于同学"],
-["assets/honor/ruoyu-gu.jpg","Ruoyu Gu","Parsons School of Design","帕森斯设计学院","顾同学"]
+["assets/designers/haokun.jpg","Haokun","Rhode Island School of Design (RISD) · MFA","罗德岛设计学院 (RISD) · MFA","Haokun"],
+["assets/designers/hanzong.jpg","Hanzong","Parsons School of Design · MFA, Photography","帕森斯设计学院 · 摄影 MFA","Hanzong"],
+["assets/designers/sammi.jpg","Sammi","Parsons School of Design · Graphic Design","帕森斯设计学院 · 平面设计","Sammi"],
+["assets/designers/baihe.jpg","Baihe","Parsons School of Design · Fashion Design","帕森斯设计学院 · 服装设计","Baihe"],
+["assets/designers/betty.jpg","Betty","Fashion Institute of Technology (FIT) · Illustration","纽约时装学院 (FIT) · 插画","Betty"],
+["assets/designers/jinjing.jpg","Jinjing","School of Visual Arts (SVA)","纽约视觉艺术学院 (SVA)","Jinjing"],
+["assets/designers/yuchen.jpg","Yuchen","School of Visual Arts (SVA) · Illustration","纽约视觉艺术学院 (SVA) · 插画","Yuchen"],
+["assets/designers/shengyu-li.jpg","Shengyu Li","New York Film Academy (NYFA) · Filmmaking","纽约电影学院 (NYFA) · 电影","李晟煜"]
 ];
 
 function pad(n){return (n<10?'0':'')+n}
