@@ -1,0 +1,144 @@
+/* RIADA — Rhode Island Arts & Design Academy
+   Palette sampled from the academy badge: navy #082554, orange #F99214, white. */
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{font-family:Georgia,'Times New Roman',serif;color:#082554;background:#fff;line-height:1.55}
+.wrap{max-width:1060px;margin:0 auto;padding:0 22px}
+img{display:block;max-width:100%}
+a{color:#F99214}
+
+/* Header */
+header{border-bottom:3px solid #082554}
+.hbar{display:flex;align-items:center;gap:16px;padding:16px 0 12px}
+.hbar img{width:64px;height:65px}
+.brand h1{font-size:34px;letter-spacing:.28em;font-weight:600}
+.brand p{font-size:10.5px;letter-spacing:.34em;color:#555;margin-top:2px}
+.lang{margin-left:auto;font-family:Helvetica,Arial,sans-serif;white-space:nowrap}
+.lang button{border:1px solid #082554;background:#fff;color:#082554;padding:5px 12px;font-size:12px;cursor:pointer;letter-spacing:.08em}
+.lang button.on{background:#082554;color:#fff}
+nav{border-top:1px solid #e3e6ec}
+nav .wrap{display:flex;flex-wrap:wrap;gap:10px 26px;padding:10px 22px;font-family:Helvetica,Arial,sans-serif;font-size:12.5px;letter-spacing:.14em}
+nav a{color:#082554;text-decoration:none}
+nav a:hover{color:#F99214}
+
+/* Hero */
+.hero{padding:56px 0 40px;border-bottom:1px solid #e3e6ec}
+.kicker{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.3em;color:#F99214;font-weight:700}
+.hero h2{font-size:40px;line-height:1.22;font-weight:600;margin:14px 0 12px;max-width:780px}
+.hero p{font-size:16.5px;color:#3c4657;max-width:700px}
+.hero .cta{margin-top:22px;font-family:Helvetica,Arial,sans-serif}
+.hero .cta a{display:inline-block;background:#082554;color:#fff;text-decoration:none;padding:12px 26px;font-size:13px;letter-spacing:.12em;font-weight:700;margin-right:10px}
+.hero .cta a.alt{background:#fff;color:#082554;border:1px solid #082554}
+
+/* Stats */
+.stats{border-bottom:1px solid #e3e6ec}
+.stats .wrap{display:flex;flex-wrap:wrap;padding:0 22px}
+.stat{flex:1 1 200px;padding:22px 18px;border-right:1px solid #e3e6ec}
+.stat:last-child{border-right:none}
+.stat b{display:block;font-size:26px;color:#082554}
+.stat span{font-family:Helvetica,Arial,sans-serif;font-size:11.5px;letter-spacing:.12em;color:#666}
+
+/* Sections */
+section{padding:44px 0;border-bottom:1px solid #e3e6ec}
+.sec-head{display:flex;align-items:baseline;gap:14px;margin-bottom:8px;flex-wrap:wrap}
+.sec-head h3{font-size:27px;font-weight:600}
+.badge{font-family:Helvetica,Arial,sans-serif;font-size:11px;font-weight:700;letter-spacing:.1em;background:#F99214;color:#fff;padding:3px 10px;border-radius:2px}
+.sec-sub{color:#3c4657;font-size:15.5px;max-width:740px;margin-bottom:20px}
+.sec-sub a{font-weight:700;text-decoration:none}
+
+/* Cards */
+.cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px}
+.card{border:1px solid #dfe3ea;padding:18px}
+.card h4{font-size:17px;margin-bottom:6px}
+.card p{font-size:13.5px;color:#4a5468;font-family:Helvetica,Arial,sans-serif;line-height:1.6}
+
+/* Honor wall */
+.honor-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(220px,1fr));gap:14px}
+.honor-card{border:1px solid #dfe3ea}
+.honor-card img{width:100%;height:230px;object-fit:cover;object-position:top}
+.honor-card .hc{padding:12px 14px}
+.honor-card h4{font-size:16.5px}
+.honor-card .yr{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.14em;color:#F99214;font-weight:700}
+.honor-card p{font-family:Helvetica,Arial,sans-serif;font-size:12.5px;color:#4a5468;line-height:1.55;margin-top:3px}
+.honor-line{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:#3c4657;line-height:1.9;margin-top:18px}
+.honor-line b{color:#082554}
+
+/* Designers Alliance — unified high-end avatars: avatar + graduating school only */
+.ally-grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px}
+.ally-card{border:1px solid #dfe3ea;padding:26px 14px 20px;text-align:center;background:#fff}
+.ally-card .avatar{width:118px;height:118px;margin:0 auto 14px;border-radius:50%;padding:4px;border:1px solid #082554;background:#fff;box-shadow:0 0 0 3px #fff,0 0 0 4px #F99214}
+.ally-card .avatar img{width:100%;height:100%;border-radius:50%;object-fit:cover;object-position:top;filter:saturate(.88) contrast(1.03)}
+.ally-card h4{font-size:16.5px;font-weight:600;letter-spacing:.02em}
+.ally-card p{font-family:Helvetica,Arial,sans-serif;font-size:11.5px;letter-spacing:.1em;text-transform:uppercase;color:#4a5468;margin-top:5px;line-height:1.55}
+
+/* Design studios */
+.dgrid{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:14px}
+.dcard{border:1px solid #dfe3ea;padding:20px 18px 16px;position:relative}
+.dcard .no{font-family:Helvetica,Arial,sans-serif;font-size:11px;letter-spacing:.2em;color:#F99214;font-weight:700}
+.dcard .mono{font-size:44px;line-height:1;color:#082554;margin:10px 0 4px;font-weight:600}
+.dcard h4{font-size:17.5px;margin-bottom:5px}
+.dcard h4 span{color:#8a94a6;font-size:13px;letter-spacing:.06em;margin-left:6px}
+.dcard p{font-size:13.5px;color:#4a5468;font-family:Helvetica,Arial,sans-serif;line-height:1.6}
+.dcard .deliv{border-top:1px solid #e3e6ec;margin-top:10px;padding-top:9px;font-size:12.5px;color:#082554;font-weight:600}
+.dcard .rule{height:3px;background:#082554;margin-top:14px}
+.dcard:nth-child(odd) .rule{background:#F99214}
+
+/* Alliances */
+.two{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:14px}
+.feature{display:grid;grid-template-columns:300px 1fr;gap:22px;border:1px solid #dfe3ea;padding:20px;margin-bottom:14px}
+.feature img{width:100%;height:100%;min-height:200px;object-fit:cover}
+.feature h4{font-size:21px;margin-bottom:4px}
+.feature .roles{font-family:Helvetica,Arial,sans-serif;font-size:11.5px;letter-spacing:.12em;color:#F99214;font-weight:700;margin-bottom:10px}
+.feature p{font-size:14.5px;color:#3c4657;font-family:Helvetica,Arial,sans-serif;line-height:1.65;margin-bottom:8px}
+@media(max-width:680px){.feature{grid-template-columns:1fr}.feature img{min-height:0;height:220px}}
+.team{font-family:Helvetica,Arial,sans-serif;font-size:13.5px;color:#3c4657;line-height:1.9;margin-top:16px}
+.team b{color:#082554}
+
+/* About facts */
+.facts{display:grid;grid-template-columns:repeat(auto-fit,minmax(230px,1fr));gap:14px;font-family:Helvetica,Arial,sans-serif}
+.fact{border:1px solid #dfe3ea;padding:16px 18px}
+.fact b{display:block;font-family:Georgia,serif;font-size:15.5px;color:#082554;margin-bottom:4px}
+.fact span{font-size:13px;color:#4a5468;line-height:1.6}
+
+/* Contact form */
+.cform{display:grid;grid-template-columns:1fr 1fr;gap:12px;font-family:Helvetica,Arial,sans-serif}
+.cform label{font-size:12px;letter-spacing:.08em;color:#082554;display:block;margin-bottom:4px}
+.cform input,.cform select,.cform textarea{width:100%;border:1px solid #c9d1de;padding:10px;font-size:14px;font-family:Helvetica,Arial,sans-serif;color:#222;background:#fff}
+.cform .full{grid-column:1/-1}
+.cform button{background:#F99214;color:#fff;border:none;padding:13px 30px;font-size:14px;letter-spacing:.12em;cursor:pointer;font-weight:700}
+.cmail{font-family:Helvetica,Arial,sans-serif;font-size:15px;margin-bottom:18px}
+.cmail a{color:#F99214;font-weight:700;text-decoration:none}
+@media(max-width:680px){.cform{grid-template-columns:1fr}}
+
+/* Footer */
+footer{background:#082554;color:#fff;padding:30px 0 36px}
+footer .wrap{display:flex;flex-wrap:wrap;gap:10px 34px;align-items:center;font-family:Helvetica,Arial,sans-serif;font-size:13px}
+footer .fname{font-family:Georgia,serif;font-size:19px;letter-spacing:.22em}
+footer a{color:#F99214;text-decoration:none}
+.note{font-family:Helvetica,Arial,sans-serif;font-size:11px;color:#8fa0bd;width:100%}
+
+/* Contact cards — phones + WeChat QR (from unaaart.us) */
+.contact-cards{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,260px));gap:14px;margin-bottom:22px}
+.ccard{border:1px solid #dfe3ea;padding:20px 16px;text-align:center}
+.ccard img{width:148px;height:148px;margin:0 auto 12px}
+.ccard h4{font-size:17px}
+.ccard p{font-family:Helvetica,'PingFang SC','Microsoft YaHei',Arial,sans-serif;font-size:12px;letter-spacing:.1em;color:#4a5468;margin:4px 0 8px}
+.ccard .cphone{font-family:Helvetica,Arial,sans-serif;font-size:16px;font-weight:700;color:#082554;text-decoration:none;letter-spacing:.04em}
+
+/* Clarity pass — RISD-style: strong clear type, high contrast, generous space */
+body{font-family:Georgia,'Songti SC','STSong','Noto Serif SC','Times New Roman',serif;color:#10233f}
+.lang,nav,.stat span,.badge,.card p,.honor-card .yr,.honor-card p,.dcard .no,.dcard p,.feature .roles,.feature p,.facts,.cform,.cmail,footer .wrap,.note,.team,.honor-line,.ccard p{font-family:Helvetica,'PingFang SC','Microsoft YaHei',Arial,sans-serif}
+nav .wrap{font-size:13px;font-weight:600}
+.hero h2{font-size:44px;letter-spacing:.01em}
+.sec-head h3{font-size:30px;letter-spacing:.02em}
+.sec-sub{font-size:16.5px;line-height:1.7;color:#2e3a4f}
+.card p{font-size:14.5px;color:#3c4657}
+.card h4{font-size:18px}
+.honor-card h4{font-size:17.5px}
+.honor-card p{font-size:13.5px;color:#3c4657}
+.dcard p{font-size:14px;color:#3c4657}
+.dcard h4{font-size:18.5px}
+.feature p{font-size:15px;color:#2e3a4f}
+.fact span{font-size:13.5px;color:#3c4657}
+.team{font-size:14px;color:#2e3a4f}
+@media(max-width:680px){.hero h2{font-size:32px}.sec-head h3{font-size:25px}}
